@@ -3,6 +3,6 @@
 
 ---
 **Skill**
-<img src="https://skillicons.dev/icons?i=js,sass,gulp,css,html&theme=dark"height="55" />
+<img src="https://skillicons.dev/icons?i=js,sass,gulp,css,html&theme=dark"/>
 <br>
 **Портфолио ждите**
