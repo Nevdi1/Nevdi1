@@ -2,7 +2,7 @@
 **Frontend-разработчик**. Верстаю адаптивные лендинги и интерфейсы.
 
 ---
-**Skill**
+**Skill**<br>
 <img src="https://skillicons.dev/icons?i=js,sass,gulp,css,html&theme=dark"/>
 <br>
 **Портфолио ждите**
